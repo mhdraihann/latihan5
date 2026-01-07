@@ -1,8 +1,3 @@
 export default function Empty() {
-  return (
-    <>
-        <div>
-        </div>
-    </>
-  )
+  return <div />;
 }
